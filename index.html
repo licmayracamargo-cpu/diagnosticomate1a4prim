@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diagnóstico de Matemática Ilustrado - Primaria (Bolivia)</title>
+<style>
+:root{--p:#1565c0;--pd:#0d47a1;--s:#00897b;--b:#cbd5e1}
+*{box-sizing:border-box;margin:0;padding:0;font-family:"Segoe UI",Tahoma,sans-serif}
+body{background:#eef4fb;color:#1e293b;line-height:1.5;padding:16px}
+.w{max-width:940px;margin:0 auto}
+header{background:linear-gradient(135deg,var(--pd),var(--s));color:#fff;padding:20px;border-radius:16px;margin-bottom:16px}
+header h1{font-size:1.4rem}header p{font-size:.9rem;opacity:.95}
+.sc{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-top:10px;font-size:.8rem}
+.sc div{background:rgba(255,255,255,.17);border:1px solid rgba(255,255,255,.3);border-radius:9px;padding:5px 10px}
+.card{background:#fff;border:1px solid var(--b);border-radius:16px;padding:22px;margin-bottom:16px}
+.card h2{font-size:1.15rem;color:var(--pd);margin-bottom:12px;border-bottom:2px solid #e2e8f0;padding-bottom:6px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.f{display:flex;flex-direction:column;gap:5px}label{font-weight:600;font-size:.88rem}
+input,select{padding:10px;border:1px solid var(--b);border-radius:8px;font-size:.95rem}
+.btn{padding:11px 20px;border:0;border-radius:10px;font-size:1rem;font-weight:700;cursor:pointer;color:#fff;background:var(--p)}
+.btn.s{background:var(--s)}.btn.o{background:#fff;color:#1e293b;border:1px solid var(--b)}.btn:disabled{opacity:.4;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.hidden{display:none!important}
+.bar{background:#e2e8f0;border-radius:99px;height:14px;overflow:hidden;margin:8px 0 14px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#f59e0b,#16a34a);width:0;transition:width .25s}
+.mas{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.mas span{font-size:2.4rem}.mas p{background:#fef9c3;border:2px solid #fde047;border-radius:14px;padding:6px 12px;font-weight:600;font-size:.92rem}
+.box{border:2px solid #bfdbfe;background:#f8fbff;border-radius:16px;padding:16px}
+.meta{font-size:.85rem;color:#64748b;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.vis{background:#fff;border:2px dashed #94a3b8;border-radius:14px;padding:12px;margin:10px 0;text-align:center}
+.q{font-size:1.25rem;font-weight:700;margin:8px 0 12px}
+.say{background:#fff;border:2px solid var(--p);color:var(--p);border-radius:99px;padding:3px 12px;font-weight:700;cursor:pointer}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.opt{padding:14px;border:3px solid var(--b);background:#fff;border-radius:14px;font-size:1.25rem;font-weight:800;cursor:pointer;display:flex;justify-content:center;align-items:center;min-height:64px}
+.opt:hover{border-color:var(--p);background:#eff6ff}.opt.sel{border-color:var(--pd);background:#dbeafe;color:var(--pd)}
+.em{font-size:2.1rem;letter-spacing:3px;line-height:1.35}
+.big{font-size:2.5rem;font-weight:800;color:var(--pd)}
+.op{font-size:1.1rem;font-weight:700;margin:4px 0}.cap{font-size:.85rem;color:#475569}
+.nc,.bx{display:inline-block;margin:4px;padding:8px 18px;border:3px solid var(--pd);border-radius:14px;font-size:1.8rem;font-weight:800;background:#fff}
+.bx.h{background:#fde047;border-color:#ca8a04}
+.coin{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:#fcd34d;border:3px solid #b45309;font-weight:800;font-size:1.2rem;margin:4px;line-height:1}
+.coin small{font-size:.6rem}
+.two{display:flex;gap:12px;flex-wrap:wrap}.two>div{flex:1 1 200px;border:2px solid #cbd5e1;border-radius:12px;padding:6px}
+.err{color:#dc2626;font-weight:700;margin-top:8px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:14px 0}
+.kpi div{border:1px solid var(--b);border-radius:12px;padding:14px;background:#f8fafc;font-size:.85rem;color:#64748b}
+.kpi b{display:block;font-size:1.4rem;color:#1e293b;margin-top:3px}
+.sum{background:#f0fdf4;border-left:4px solid var(--s);padding:12px 14px;border-radius:8px}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.88rem}
+th,td{border:1px solid var(--b);padding:8px;text-align:left;vertical-align:top}th{background:#f1f5f9}
+.ok{color:#16a34a;font-weight:700}.no{color:#dc2626;font-weight:700}
+@media print{body{background:#fff;padding:0}.np{display:none!important}}
+</style></head><body><div class="w">
+<header><h1>🦙 Evaluación Diagnóstica de Matemática — Educación Primaria</h1>
+<p>1.º a 4.º Año de Escolaridad · 10 actividades ilustradas, adecuadas a la edad de cada grado · Cada actividad vale 10 puntos</p>
+<div class="sc"><div><b>ED:</b> 0 – 50</div><div><b>DA:</b> 51 – 68</div><div><b>DO:</b> 69 – 84</div><div><b>DP:</b> 85 – 100</div></div></header>
+
+<section id="s1" class="card"><h2>1. Datos generales</h2><div class="g">
+<div class="f"><label>Nombre y apellido del/de la estudiante *</label><input id="nm" placeholder="Ej.: Mateo Mamani Quispe"></div>
+<div class="f"><label>Año de escolaridad *</label><select id="gr"><option value="1">1.º de Primaria (6–7 años)</option><option value="2">2.º de Primaria (7–8 años)</option><option value="3">3.º de Primaria (8–9 años)</option><option value="4">4.º de Primaria (9–10 años)</option></select></div>
+<div class="f"><label>Unidad Educativa *</label><input id="sc"></div>
+<div class="f"><label>Maestro/a *</label><input id="tc"></div>
+<div class="f"><label>Paralelo / Turno</label><input id="pl" placeholder="Ej.: A - Mañana"></div>
+<div class="f"><label>Fecha</label><input type="date" id="dt"></div></div>
+<div id="e1" class="err hidden"></div>
+<div class="row"><button class="btn" id="go">¡Comenzar la aventura!</button></div></section>
+
+<section id="s2" class="card hidden"><h2 id="t2"></h2><div class="bar"><i id="pf"></i></div>
+<div class="mas"><span>🦙</span><p id="ms"></p></div>
+<div id="ac"></div><div id="e2" class="err hidden"></div>
+<div class="row"><button class="btn o" id="pv">⬅ Anterior</button><button class="btn" id="nx">Siguiente ➡</button><button class="btn s hidden" id="fa">⭐ Terminar y ver informe</button></div></section>
+
+<section id="s3" class="card hidden"><h2>Informe diagnóstico individual</h2><div id="rm" style="font-size:.93rem"></div>
+<div class="kpi"><div>Puntaje<b id="k1"></b></div><div>Valoración<b id="k2"></b></div><div>Actividades logradas<b id="k3"></b></div></div>
+<div class="sum" id="sm"></div>
+<div style="overflow-x:auto"><table><thead><tr><th>#</th><th>Habilidad</th><th>Respuesta</th><th>Puntaje</th><th>Estado</th></tr></thead><tbody id="tb"></tbody></table></div>
+<div class="row np"><button class="btn" onclick="window.print()">🖨 Imprimir / Guardar PDF</button><button class="btn o" id="nw">Evaluar otro estudiante</button></div></section>
+</div>
+<script>
+/* ===== Ayudas visuales (todo dibujado en SVG/emoji, sin imágenes externas) ===== */
+const E=(e,n)=>`<div class="em">${(e+" ").repeat(n)}</div>`;
+const sv=(w,h,b)=>`<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="max-width:100%">${b}</svg>`;
+const TRI=sv(110,100,`<polygon points="55,8 104,92 6,92" fill="#f59e0b" stroke="#92400e" stroke-width="3"/>`);
+const CIR=sv(100,100,`<circle cx="50" cy="50" r="44" fill="#38bdf8" stroke="#075985" stroke-width="3"/>`);
+const SQU=sv(100,100,`<rect x="10" y="10" width="80" height="80" fill="#4ade80" stroke="#166534" stroke-width="3"/>`);
+const CUBE=sv(110,110,`<polygon points="20,40 70,40 70,95 20,95" fill="#60a5fa" stroke="#1e3a8a" stroke-width="3"/><polygon points="20,40 45,15 95,15 70,40" fill="#93c5fd" stroke="#1e3a8a" stroke-width="3"/><polygon points="70,40 95,15 95,70 70,95" fill="#2563eb" stroke="#1e3a8a" stroke-width="3"/>`);
+function pie(n,d){const P=Math.PI,c=(a,r)=>[50+r*Math.cos(a),50+r*Math.sin(a)];let b=`<circle cx="50" cy="50" r="44" fill="#fff" stroke="#334155" stroke-width="3"/>`;
+ for(let i=0;i<d;i++){const a1=i/d*2*P-P/2,a2=(i+1)/d*2*P-P/2,p1=c(a1,44),p2=c(a2,44);
+  b+=`<path d="M50 50 L${p1[0]} ${p1[1]} A44 44 0 0 1 ${p2[0]} ${p2[1]}Z" fill="${i<n?"#fb923c":"#fff"}" stroke="#334155" stroke-width="2"/>`}
+ return sv(100,100,b)}
+function clk(h,m){const R=Math.PI/180,ah=((h%12)+m/60)*30,am=m*6;
+ const hd=(a,l,w)=>`<line x1="60" y1="60" x2="${60+l*Math.sin(a*R)}" y2="${60-l*Math.cos(a*R)}" stroke="#1e293b" stroke-width="${w}" stroke-linecap="round"/>`;
+ let t="";for(let i=1;i<=12;i++)t+=`<text x="${60+46*Math.sin(i*30*R)}" y="${65-46*Math.cos(i*30*R)}" font-size="12" text-anchor="middle" font-weight="700">${i}</text>`;
+ return sv(120,120,`<circle cx="60" cy="60" r="56" fill="#fff" stroke="#0d47a1" stroke-width="4"/>${t}${hd(ah,26,5)}${hd(am,40,3)}<circle cx="60" cy="60" r="4" fill="#dc2626"/>`)}
+function bt(d,u){let b="";for(let i=0;i<d;i++)b+=`<rect x="${6+i*18}" y="5" width="14" height="70" fill="#60a5fa" stroke="#1e3a8a"/>`;
+ for(let i=0;i<u;i++)b+=`<rect x="${d*18+16+(i%4)*16}" y="${5+Math.floor(i/4)*16}" width="13" height="13" fill="#fbbf24" stroke="#92400e"/>`;
+ return sv(d*18+100,80,b)+`<p class="cap">🟦 = 1 decena (10) &nbsp; 🟨 = 1 unidad (1)</p>`}
+const grid=(c,r)=>{let b="";for(let i=0;i<c;i++)for(let j=0;j<r;j++)b+=`<rect x="${4+i*26}" y="${4+j*26}" width="26" height="26" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>`;return sv(c*26+8,r*26+8,b)};
+const rc=(a,b)=>{const k=15,w=a*k,h=b*k;return sv(230,130,`<rect x="30" y="24" width="${w}" height="${h}" fill="#fde68a" stroke="#92400e" stroke-width="3"/><text x="${30+w/2}" y="16" text-anchor="middle" font-weight="800" font-size="15">${a} cm</text><text x="${38+w}" y="${24+h/2+5}" font-weight="800" font-size="15">${b} cm</text>`)};
+const coin=v=>`<span class="coin">${v}<small>Bs</small></span>`;
+const nc=l=>l.map(x=>`<span class="nc">${x}</span>`).join("");
+const bx=l=>l.map(x=>`<span class="bx${x==="?"?" h":""}">${x}</span>`).join("");
+const big=t=>`<div class="big">${t}</div>`;
+
+/* ===== Actividades: [habilidad, ilustración, pregunta, opciones, índice correcto] =====
+   Una opción puede ser texto o [dibujo, etiqueta para el informe] */
+const D={
+1:{n:"1.º de Primaria",Q:[
+["Conteo hasta 20",E("🍎",8),"Cuenta con tu dedito. ¿Cuántas manzanas hay?",["6","7","8","9"],2],
+["Comparación de cantidades",`<div class="two"><div><b>Grupo A</b>${E("🐟",5)}</div><div><b>Grupo B</b>${E("🐟",9)}</div></div>`,"¿En qué grupo hay MÁS peces?",["Grupo A","Grupo B","Hay igual"],1],
+["Suma con objetos",`${E("🍌",3)}<div class="op">➕</div>${E("🍌",4)}`,"Juntamos todas las bananas. ¿Cuántas hay en total?",["6","7","8","9"],1],
+["Resta con objetos",`${E("🎈",6)}<div class="op">💨 Se escapan 2 globos</div>`,"¿Cuántos globos quedan?",["3","4","5","8"],1],
+["Figuras geométricas",TRI,"¿Cómo se llama esta figura?",["Círculo","Triángulo","Cuadrado"],1],
+["Figuras geométricas","","Toca el CUADRADO.",[[TRI,"Triángulo"],[CIR,"Círculo"],[SQU,"Cuadrado"]],2],
+["Orden numérico",bx([5,6,"?",8]),"¿Qué número falta?",["6","7","9"],1],
+["Patrones",`<div class="em">🔴 🔵 🔴 🔵 🔴 ❓</div>`,"¿Qué viene después?",["🔴","🔵","🟢"],1],
+["Nociones espaciales",`<div class="em">🐱<br>📦</div>`,"¿Dónde está el gato?",["Encima de la caja","Debajo de la caja","Dentro de la caja"],0],
+["Número mayor",nc([12,19,15]),"¿Cuál es el número MAYOR?",["12","19","15"],1]]},
+2:{n:"2.º de Primaria",Q:[
+["Valor posicional (decenas y unidades)",bt(4,7),"¿Qué número forman estos bloques?",["47","74","407","11"],0],
+["Suma hasta 100",big("36 + 25"),"Ana tiene 36 figuritas y compra 25 más. ¿Cuántas tiene ahora?",["51","59","61","65"],2],
+["Resta hasta 100",big("50 − 18"),"En la panadería había 50 panes y se vendieron 18. ¿Cuántos panes quedan?",["32","38","42","68"],0],
+["Dinero (bolivianos)",`<div>${coin(5)}${coin(5)}${coin(5)}${coin(2)}</div>`,"¿Cuántos bolivianos hay en total?",["15 Bs","17 Bs","19 Bs","12 Bs"],1],
+["Cuerpos geométricos",CUBE,"Esto parece un dado. ¿Qué cuerpo geométrico es?",["Esfera","Cubo","Cono"],1],
+["Lectura del reloj",clk(3,0),"¿Qué hora marca el reloj?",["3:00","6:00","9:00","12:00"],0],
+["Series numéricas",bx([25,30,35,"?",45]),"Cuenta de 5 en 5. ¿Qué número falta?",["38","40","50"],1],
+["Comparación de números",nc([58,85,76]),"¿Cuál es el número MENOR?",["58","85","76"],0],
+["Multiplicación inicial",E("🧒",4),"Cada niño tiene 2 manos. ¿Cuántas manos hay en total?",["6","8","10","4"],1],
+["Días de la semana",`<div class="em" style="font-size:1.3rem">Lunes · Martes · Miércoles · <b>Jueves</b> · ❓ · Sábado</div>`,"¿Qué día viene después del jueves?",["Viernes","Domingo","Martes"],0]]},
+3:{n:"3.º de Primaria",Q:[
+["Valor posicional hasta 1.000",big("482"),"En el número 482, ¿cuánto vale el 4?",["4","40","400","48"],2],
+["Suma hasta 1.000",big("345 + 278"),"Un bus llevó 345 pasajeros en la mañana y 278 en la tarde. ¿Cuántos pasajeros llevó en total?",["513","613","623","723"],2],
+["Resta hasta 1.000",big("500 − 165"),"Mamá tiene 500 Bs y paga una cuenta de 165 Bs. ¿Cuánto le queda?",["335","345","435"],0],
+["Multiplicación (filas y columnas)",`<div class="em">🍪🍪🍪<br>🍪🍪🍪<br>🍪🍪🍪<br>🍪🍪🍪</div>`,"Hay 4 filas con 3 galletas cada una. ¿Cuántas galletas hay en total?",["7","12","16","9"],1],
+["División como reparto",E("🍬",12),"Reparte 12 dulces en partes iguales entre 3 niños. ¿Cuántos dulces recibe cada uno?",["3","4","6"],1],
+["Fracciones (lectura)",pie(1,4),"¿Qué fracción de la pizza está pintada de naranja?",["1/2","1/4","3/4","1/3"],1],
+["Fracciones (representación)","","¿Cuál pizza tiene pintada la MITAD (1/2)?",[[pie(1,4),"1/4"],[pie(1,2),"1/2"],[pie(3,4),"3/4"]],1],
+["Lectura del reloj",clk(3,30),"¿Qué hora marca el reloj?",["3:30","6:15","3:06","4:30"],0],
+["Perímetro",rc(5,3),"Mira el rectángulo. ¿Cuánto mide todo su contorno (perímetro)?",["8 cm","15 cm","16 cm","30 cm"],2],
+["Problema de varios pasos",`<div>${E("🍪",3)}<div class="op">Cada paquete cuesta</div>${coin(8)}</div>`,"Lucía compra 3 paquetes de galletas a 8 Bs cada uno y paga con un billete de 50 Bs. ¿Cuánto recibe de cambio?",["24 Bs","26 Bs","34 Bs","42 Bs"],1]]},
+4:{n:"4.º de Primaria",Q:[
+["Valor posicional hasta 9.999",big("7.254"),"¿Cuánto vale el 7 en el número 7.254?",["7","70","700","7.000"],3],
+["Lectura de números",big("5.309"),"¿Cómo se lee este número?",["Cinco mil trescientos nueve","Cinco mil treinta y nueve","Quinientos tres mil nueve"],0],
+["Suma de cuatro cifras",big("2.345 + 1.678"),"Una escuela recibió 2.345 libros y luego 1.678 más. ¿Cuántos libros tiene ahora?",["3.913","4.023","4.013","3.023"],1],
+["Multiplicación",E("🛍️",3),"Hay 3 bolsas con 24 naranjas cada una. ¿Cuántas naranjas hay en total?",["27","62","72","82"],2],
+["División",`<div class="em">💰 ➗ 👧👦👧👦</div>`,"Se reparten 84 Bs en partes iguales entre 4 hermanos. ¿Cuánto recibe cada uno?",["20 Bs","21 Bs","24 Bs"],1],
+["Comparación de fracciones","","¿Qué pizza tiene MÁS parte pintada?",[[pie(1,4),"1/4"],[pie(1,2),"1/2"],[pie(1,8),"1/8"]],1],
+["Fracciones equivalentes",pie(1,2)+`<p class="cap">Esta pizza muestra 1/2</p>`,"¿Cuál pizza muestra una fracción que vale lo mismo?",[[pie(2,4),"2/4"],[pie(1,3),"1/3"],[pie(2,3),"2/3"]],0],
+["Perímetro",rc(8,5),"¿Cuál es el perímetro de este rectángulo?",["13 cm","26 cm","40 cm"],1],
+["Área con cuadrícula",grid(4,3),"Cada cuadradito mide 1 cm². ¿Cuál es el área de esta figura?",["7 cm²","12 cm²","14 cm²","16 cm²"],1],
+["Dinero con decimales",`<div class="em">🍞 7,50 Bs &nbsp;➕&nbsp; 🥛 6 Bs</div>`,"¿Cuánto se paga por el pan y la leche?",["12,50 Bs","13,50 Bs","14,00 Bs","13,05 Bs"],1]]}};
+
+const MS=["¡Tú puedes! 💪","¡Muy bien, sigue así! ⭐","¡Mira con atención! 👀","¡Casi terminas! 🎉","¡Qué buen trabajo! 👏"];
+const $=i=>document.getElementById(i);
+const lab=o=>Array.isArray(o)?o[1]:o;
+const S={g:"1",i:0,a:{},m:null};
+$("dt").valueAsDate=new Date();
+function show(id){["s1","s2","s3"].forEach(x=>$(x).classList.toggle("hidden",x!==id));window.scrollTo({top:0,behavior:"smooth"})}
+
+$("go").onclick=()=>{
+  const nm=$("nm").value.trim(),sc=$("sc").value.trim(),tc=$("tc").value.trim();
+  if(!nm||!sc||!tc){$("e1").textContent="Completa el nombre del estudiante, la unidad educativa y el/la maestro/a.";$("e1").classList.remove("hidden");return}
+  $("e1").classList.add("hidden");
+  S.g=$("gr").value;S.i=0;S.a={};S.m={nm,sc,tc,pl:$("pl").value.trim()||"No especificado",dt:$("dt").value};
+  $("t2").textContent="Actividades — "+D[S.g].n;show("s2");draw();
+};
+function say(t){if(!window.speechSynthesis)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="es-ES";u.rate=.9;speechSynthesis.speak(u)}
+function draw(){
+  const Q=D[S.g].Q,q=Q[S.i];$("e2").classList.add("hidden");
+  $("pf").style.width=((S.i+1)/Q.length*100)+"%";$("ms").textContent=MS[S.i%MS.length];
+  $("ac").innerHTML=`<div class="box"><div class="meta"><b>Actividad ${S.i+1} de ${Q.length}</b>${window.speechSynthesis?'<button class="say" id="sy">🔊 Escuchar</button>':""}</div>${q[1]?`<div class="vis">${q[1]}</div>`:""}<div class="q">${q[2]}</div><div class="opts" id="ol"></div></div>`;
+  if($("sy"))$("sy").onclick=()=>say(q[2]);
+  q[3].forEach((o,k)=>{const b=document.createElement("button");b.className="opt"+(S.a[S.i]===k?" sel":"");b.innerHTML=Array.isArray(o)?o[0]:o;b.setAttribute("aria-label",lab(o));b.onclick=()=>{S.a[S.i]=k;draw()};$("ol").appendChild(b)});
+  $("pv").disabled=S.i===0;$("nx").classList.toggle("hidden",S.i===Q.length-1);$("fa").classList.toggle("hidden",S.i!==Q.length-1);
+}
+$("pv").onclick=()=>{S.i--;draw()};$("nx").onclick=()=>{S.i++;draw()};
+function lvl(p){
+  if(p<=50)return["En Desarrollo (ED)","Requiere acompañamiento focalizado, material concreto y seguimiento cercano en las habilidades básicas del grado."];
+  if(p<=68)return["Desarrollo Aceptable (DA)","Alcanza lo mínimo esperado; conviene reforzar las habilidades no logradas con práctica guiada."];
+  if(p<=84)return["Desarrollo Óptimo (DO)","Buen dominio de los contenidos del grado; consolidar la autonomía y profundizar en problemas de aplicación."];
+  return["Desarrollo Pleno (DP)","Domina las habilidades evaluadas; puede avanzar hacia retos de mayor complejidad."];
+}
+$("fa").onclick=()=>{
+  const Q=D[S.g].Q,miss=Q.map((_,k)=>k).filter(k=>S.a[k]===undefined);
+  if(miss.length){$("e2").textContent="Faltan actividades por responder: "+miss.map(k=>k+1).join(", ");$("e2").classList.remove("hidden");return}
+  let t=0;const ok=[],no=[];
+  const rows=Q.map((q,k)=>{const c=S.a[k]===q[4];if(c){t+=10;ok.push(q[0])}else no.push(q[0]);
+    return`<tr><td>${k+1}</td><td><b>${q[0]}</b></td><td>${lab(q[3][S.a[k]])}${c?"":`<br><small>Esperado: ${lab(q[3][q[4]])}</small>`}</td><td><b>${c?10:0}</b> / 10</td><td class="${c?"ok":"no"}">${c?"Logrado":"Por reforzar"}</td></tr>`}).join("");
+  const L=lvl(t);
+  $("rm").innerHTML=`<b>Estudiante:</b> ${S.m.nm} | <b>Grado:</b> ${D[S.g].n} | <b>U.E.:</b> ${S.m.sc}<br><b>Maestro/a:</b> ${S.m.tc} | <b>Paralelo/Turno:</b> ${S.m.pl} | <b>Fecha:</b> ${S.m.dt}`;
+  $("k1").textContent=t+" / 100";$("k2").textContent=L[0];$("k3").textContent=ok.length+" de "+Q.length;
+  $("sm").innerHTML=`<b>Síntesis:</b> ${S.m.nm} obtuvo ${t} de 100 puntos (${L[0]}). `+(ok.length?`Muestra dominio en: ${ok.join(", ")}. `:"")+(no.length?`Áreas a reforzar: ${no.join(", ")}. `:"Logró todas las habilidades evaluadas. ")+L[1];
+  $("tb").innerHTML=rows;show("s3");
+};
+$("nw").onclick=()=>{$("nm").value="";show("s1")};
+</script></body></html>
